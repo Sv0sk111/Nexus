@@ -1,4 +1,4 @@
-DISCLAIMER
+# DISCLAIMER
 
 Educational project — use at your own risk!
 This is not an official cheat, and it is not affiliated with Roblox, Epic Games, Mojang or Cfx.re. It is a third-party external overlay for Roblox, Fortnite, Minecraft and FiveM. It is provided as-is, with no warranty of any kind. Read the rest of this disclaimer before running it.
@@ -40,7 +40,7 @@ This software is provided "as is", without warranty of any kind, express or impl
 To remove it, close the overlay from the tray icon (or kill the process), delete its install directory, and remove any startup shortcut it created. Your config profile lives in that same directory — back it up first if you want to keep your binds and ESP colours. Nothing is stored server-side; once it's gone locally, it's gone.
 
 9. By running this you accept all of the above.
-INSTALLATION
+# INSTALLATION
 
     Click the latest release button on the right side of the repository's page and download Nexus.exe.
     Put it in its own folder — the overlay writes config.ini next to the exe, so don't run it out of Downloads.
