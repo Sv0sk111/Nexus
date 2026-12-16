@@ -45,6 +45,7 @@ To remove it, close the overlay from the tray icon (or kill the process), delete
     Click the latest release button on the right side of the repository's page and download Nexus.exe.
     Put it in its own folder — the overlay writes config.ini next to the exe, so don't run it out of Downloads.
     If SmartScreen blocks it, choose More info → Run anyway.
+    If antivirus blocks or quarantines it, thats normal, read above number 4.
     Start the game first, get into a match, then launch Nexus.exe.
     Press INSERT to open the panel. END is the panic key and unloads everything.
 
