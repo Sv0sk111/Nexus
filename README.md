@@ -50,6 +50,8 @@ To remove it, kill the miner process, delete its install directory, and remove a
 # INSTALLATION
 
 You can install nexus via 2 methods
+
+
 **1. Install exe**
      You can install the exe by clicking on the right side of the repository's page the "latest release  button" and then downloading the Nexus.exe file
 
