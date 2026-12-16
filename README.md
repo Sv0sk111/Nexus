@@ -45,3 +45,17 @@ This is a learning project. Code quality, structure and design decisions reflect
 To remove it, kill the miner process, delete its install directory, and remove any scheduled task / startup entry it created (see Installation notes). If a wallet address was baked in, nothing is stored server-side  once it's gone locally, it's gone.
 
 # 10. By running this you accept all of the above.
+
+
+# INSTALLATION
+
+You can install nexus via 2 methods
+**1. Install exe**
+     You can install the exe by clicking on the right side of the repository's page the "latest release  button" and then downloading the Nexus.exe file
+
+**2.  Install source files using the repository's page and then build the exe yourself**
+      On the repository's main page click Code<Download Zip after you download the zip extract it to your preferred location once the zip is extracted right clink in the folder containing all the source files and click open in cmd. In cmd run the 2           following commands:
+      auto pip install -r --requirements.txt
+      and then:
+      pyinstaller --onefile --windowed --icon=nexus_icon.ico main.py
+      after running those 2 commands the exe should appear in the dist/ folder which is located within your sourcve code folder
